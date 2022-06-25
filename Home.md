@@ -6,6 +6,7 @@ The SPCBT is the most accessible and user-friendly app designed to help employee
 ## Contact Us
 SPCBT is designed, implemented, and maintained by Ujjwal Gautam, Robert Cardinalli, Li Liang, and Nanami Kimoto
 
+(images/signin.png)
 
 # User Guide
 
