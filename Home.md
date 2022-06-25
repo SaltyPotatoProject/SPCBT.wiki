@@ -33,7 +33,7 @@ Users with admin privilege are authorized to allocate a budget for employees.
 ![alt text](https://raw.githubusercontent.com/SaltyPotatoProject/SPCBT/main/images/allocate.png "allocate")
 
 ## Security Notes/Disclaimer
-SPCBT is designed for corporate use with elevated privileges granted to the admin. Employees' expenses are transparent only to the admin of the website. The application code and default access credentials are available publicly, making it vulnerable to security attacks.
+SPCBT is designed for corporate use with elevated privileges granted to the admin. Employees' expenses are visible only to the admin of the website. The application code and default access credentials are available publicly, making it vulnerable to security attacks.
 
 The settings.json file contains default credentials and must not be made publicly visible. 
 
