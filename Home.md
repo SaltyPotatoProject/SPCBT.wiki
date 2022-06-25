@@ -11,7 +11,7 @@ SPCBT is designed, implemented, and maintained by Ujjwal Gautam, Robert Cardinal
 
 ## SignIn Page:
 The application lands at the login page and requires successful sign-in for users and admin.
-    (https://github.com/SaltyPotatoProject/SPCBT/blob/main/images/signin.png)
+    (images/signin.png)
     
 ## Employee Homepage:
 On successful login, the employee is redirected to the homepage. Employees can view their historical expenses and add new expenses to the database.
